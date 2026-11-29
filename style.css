@@ -188,6 +188,9 @@ footer.site{background:var(--purple);color:var(--cream);padding:2rem 0 2.4rem;bo
 footer.site a{color:var(--gold-light)}
 footer.site nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-bottom:1rem}
 footer.site .fine{opacity:1;font-size:1.05rem;max-width:46rem;color:var(--cream)}
+footer.site .fb-follow{margin:.15rem 0 1rem}
+footer.site .fb-follow a{display:inline-flex;align-items:center;gap:.45rem;color:var(--gold-light)}
+footer.site .fb-icon{width:1.1rem;height:1.1rem;flex:none;display:block;max-width:none}
 
 /* 404 / misc */
 .center{text-align:center;padding:3rem 0}
