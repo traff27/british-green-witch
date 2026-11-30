@@ -184,6 +184,7 @@ ul.plain li{margin:.35rem 0}
 .signup p{margin:.3rem 0}
 .signup-note{margin:.9rem 0 0;color:var(--muted);font-size:1.05rem;max-width:var(--measure)}
 .ml-embedded{margin:.6rem 0}
+.ml-form-todo{border:1px dashed var(--gold);background:var(--cream);padding:1rem 1.1rem;margin:.4rem 0;color:var(--muted)}
 
 /* Footer */
 footer.site{background:var(--purple);color:var(--cream);padding:2rem 0 2.4rem;border-top:3px solid var(--gold);font-size:1.125rem}
