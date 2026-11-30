@@ -255,3 +255,16 @@ blockquote.pull{font-style:italic;font-size:1.4rem;border-left:2px solid var(--g
   .banner-text{padding:1.5rem 0 1.7rem}
   .banner-text>*{max-width:100%}
 }
+
+.gift-band{display:grid;grid-template-columns:120px 1fr;gap:1.4rem;align-items:center;border:1px solid var(--rule);background:#fff;padding:1.2rem 1.3rem;margin:0 0 2.4rem;box-shadow:0 1px 0 rgba(28,15,32,.04)}
+.gift-band img{width:100%;max-width:120px;aspect-ratio:5/8;object-fit:cover;margin:0;box-shadow:0 8px 24px rgba(28,15,32,.28)}
+.gift-band .kicker{margin:0 0 .25rem}
+.gift-band h2{margin:.1rem 0 .45rem;font-size:1.45rem}
+.gift-band h2 a{color:var(--purple);text-decoration:none}
+.gift-band h2 a:hover{color:var(--link)}
+.gift-band p{margin:0 0 .4rem}
+.gift-cover{max-width:220px;width:100%;height:auto;display:block;margin:0 0 1rem;box-shadow:0 8px 24px rgba(28,15,32,.28)}
+@media (max-width:640px){
+  .gift-band{grid-template-columns:1fr;text-align:center}
+  .gift-band img{margin:0 auto}
+}
