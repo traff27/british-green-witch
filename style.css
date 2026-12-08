@@ -168,8 +168,6 @@ nav.main a:hover,nav.main a[aria-current="page"]{color:var(--gold-light);border-
 .buy-box h2{margin-top:0}
 .buy-box p{margin:.3rem 0 .7rem}
 .formats{margin:0 0 .6rem;color:var(--muted);font-size:1.125rem}
-.btn.coming{background:transparent;color:var(--purple);border-color:var(--gold);cursor:default;pointer-events:none}
-.buy-box .btn.coming{display:inline-block}
 main.page{padding:2rem 0 3.5rem}
 ul.plain{padding-left:1.2rem}
 ul.plain li{margin:.35rem 0}
